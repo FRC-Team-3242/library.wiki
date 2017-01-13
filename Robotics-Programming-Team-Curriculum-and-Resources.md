@@ -12,9 +12,15 @@ Resources:
 
 Main Topics: Adding, history (log command), (checking the) status, committing, branching, pushing, pulling, merging, merge conflicts, collaboration, reverting, rebasing, checkout
 
+[Official Git Tutorial](https://git-scm.com/docs/gittutorial) - "This tutorial explains how to import a new project into Git, make changes to it, and share changes with other developers." Official git tutorial, so an extremely reliable source of info. Simple - but in a good way. Good for beginners and for reference for the more experienced.
+
 [Try Git](https://try.github.io/levels/1/challenges/1) - Interactive git tutorial. Good for 1st time practice. Covers adding, history, status, committing, branching, pushing, pulling, merging, checkout, but at a fairly basic level.
 
 [Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/) - Series of written guides. Quite comprehensive, includes all main topics. The "Getting Started", "Collaborating", and "Collaborating" sections are recommended.
+
+[TutorialsPoint Git Tutorial](https://www.tutorialspoint.com/git/git_quick_guide.htm) - Series of written guides. Not yet reviewed.
+
+
 
 
 # 3. Robotics Practice - Drive
