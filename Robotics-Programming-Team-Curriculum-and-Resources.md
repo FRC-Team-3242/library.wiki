@@ -1,6 +1,6 @@
 # 1. Java/Basic Programming Basics   
 
-Main topics: Data storage, functions, loops, conditionals, object-oriented progamming
+Main topics: Data storage, functions, loops, conditionals, object-oriented programming. Make sure that you know how to make and edit programs in eclipse.
 
 Resources:
 
@@ -10,9 +10,11 @@ Resources:
 
 # 2. Git + Github
 
-Main Topics: Adding, history (log command), committing, branching, pushing, pulling, merging, merge conflicts, collaboration, reverting, rebasing, checkout
+Main Topics: Adding, history (log command), (checking the) status, committing, branching, pushing, pulling, merging, merge conflicts, collaboration, reverting, rebasing, checkout
 
-[Try Git](https://try.github.io/levels/1/challenges/1) - Interactive git tutorial. Covers ...
+[Try Git](https://try.github.io/levels/1/challenges/1) - Interactive git tutorial. Good for 1st time practice. Covers adding, history, status, committing, branching, pushing, pulling, merging, checkout, but at a fairly basic level.
+
+[Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/) - Series of written guides. Quite comprehensive, includes all main topics. The "Getting Started", "Collaborating", and "Collaborating" sections are recommended.
 
 
 # 3. Robotics Practice - Drive
