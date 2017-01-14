@@ -1,9 +1,29 @@
-- Download and install the [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Java Development Kit)
-    - Don't forget to click accept license agreement
-- Download and install [eclipse](https://www.eclipse.org/downloads/download.php?file=/oomph/epp/neon/R2a/eclipse-inst-win64.exe)
-    - When you run the installer, it will ask which version of java to install
-        - Choose Eclipse IDE for Java Developers
+# Java, Eclipse, and FRC Plugins
 
-To program the FRC robots, you must install the FRC plugins.
+This [WPIlibs ScreenSteps guide](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599681-installing-eclipse-c-java) outlines most all of the steps needed to install Java, eclipse, and the FRC plugins. This guide should have the most up to date info, as it is maintained by FIRST. However, much of the info in the guide is unnecessary (for our team). Use your judgement. Note: the title of sections that are a continuation of the previous section are in grey.
 
-- To install the FRC plugins, follow these [instructions](http://wpilib.screenstepslive.com/s/4485/m/13503/l/599679-installing-eclipse-c-java).
+The most relevant sections (for us) include: 
+- "Getting Java", 
+- "Getting Eclipse"
+- "Download Eclipse" (click "download packages)
+- "Unpack the eclipse folder and move it to Program Files"
+- "Move the extracted eclipse folder to Program Files" (note: it doesn't need to be in program files; any convenient and memorable  location will do)
+- "Starting Eclipse for the first time"
+- "Setting up the JDK in eclipse (Java teams only)"
+- "Configuring eclipse" 
+- "Installing the development plugins - Option 1: Online Install"
+- "Troubleshooting" (if you have problems)
+
+Including all continuations (in grey), which are unlisted.
+
+# FRC 2017 Update Suite
+
+See [WPIlibs guide](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599671-installing-the-frc-2017-update-suite-all-languages). You will have to make an NI (National Instruments) account to download the update suite and will need it when installing.
+
+Serial Number: M82X13780
+
+Tools can be found here:
+
+Imaging tool: C:\Program Files (x86)\National Instruments\LabVIEW 2016\project\roboRIO Tool
+
+Driver Station: C:\Program Files (x86)\FRC Driver Station
