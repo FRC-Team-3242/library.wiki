@@ -29,3 +29,6 @@ Imaging tool: C:\Program Files (x86)\National Instruments\LabVIEW 2016\project\r
 Driver Station: C:\Program Files (x86)\FRC Driver Station
 
 # Git + Github
+
+See this [guide](https://www.atlassian.com/git/tutorials/install-git/windows/). Don't mind the other sections or the optional step.
+
