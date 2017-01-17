@@ -6,6 +6,8 @@ Universal Resources:
 
 [FRC javadocs](http://first.wpi.edu/FRC/roborio/release/docs/java/) - documentation for included FRC library.
 
+Old Projects on Github - Completed projects on github can be used as a reference. The 2016 project is a complete robot, featuring driving, subsystems (shooting, ect.), sensors, and autonomous (but no vision). The 2017 Pre-season project has only drive code.
+
 # 1. Java/Programming Basics   
 
 Main topics: Data storage, functions, loops, conditionals, object-oriented programming. Make sure that you know how to make and edit programs in eclipse.
@@ -34,13 +36,21 @@ Resources:
 
 Main Topics: ArcadeDrive, TankDrive, MechanumDrive, mapping actions to controllers (XBOX), motor controllers (Talon, CANTalon, Jaguar, ect.), CAN and roboRIO ports, CAN subsystem, roboRIO networking, inverting motor(s)
 
-Create a program that drives a robot using input from one or more controllers.
+Create a program that drives a robot using input from one or more controllers. Also learn to connect to, configure, and image the roboRIO.
 
 Resources:
 
-[WPIlibs Joysticks](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599723-joysticks)
+[WPIlibs: Joysticks](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599723-joysticks)
 
-...
+[WPIlibs: Using actuators (motors, servos, and relays)](https://wpilib.screenstepslive.com/s/4485/m/13809/c/88897)
+
+[WPIlibs: Using CAN Devices](https://wpilib.screenstepslive.com/s/4485/m/13809/c/88896)
+
+[WPIlibs: Imaging your roboRIO](https://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)
+
+[WPIlibs: RoboRIO Networking](https://wpilib.screenstepslive.com/s/4485/m/13503/l/242608-roborio-networking)
+
+[TALON SRX (CANTalon) Software Reference Manual](https://www.ctr-electronics.com/Talon%20SRX%20Software%20Reference%20Manual.pdf)
 
 
 # 4. Robotics Practice - Sensors
