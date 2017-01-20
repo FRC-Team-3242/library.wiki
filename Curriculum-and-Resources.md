@@ -44,7 +44,7 @@ Resources:
 
 [WPIlibs: Using actuators (motors, servos, and relays)](https://wpilib.screenstepslive.com/s/4485/m/13809/c/88897)
 
-[WPIlibs: Using CAN Devices](https://wpilib.screenstepslive.com/s/4485/m/13809/c/88896)
+[WPIlibs: Using CAN Devices](https://wpilib.screenstepslive.com/s/4485/m/13809/c/88896) - Section of articles with some descriptions on the usage and functions of the CAN devices used for FRC.  
 
 [WPIlibs: Imaging your roboRIO](https://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)
 
