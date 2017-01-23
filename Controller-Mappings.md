@@ -2,6 +2,14 @@
 
 TBD
 
+# 2017 Pre-Season / Prototype 
+
+TankDrive - Left stick y-axis controls left treads, right stick y-axis controls right treads.
+
+Left Trigger - reverse ball pickup (picks them up)
+
+Right Trigger - forward ball pickup (doesn't pick them up)
+
 # 2016 - "Boulder Dash"
 
 TankDrive - Left stick y-axis controls left treads, right stick y-axis controls right treads.
