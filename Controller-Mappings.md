@@ -33,9 +33,15 @@ Note: when going straight forward, turns slightly to the left. Must manually adj
 
 # 2015 - "Two Chain"
 
-do later
+MecanumDrive- Left stick y-axis controls moving forward or backward, left stick x-axis controls strafe, right stick x-axis controls turning.
 
 
+Button Mappings- 
 
+LT- Brings hooks down
 
+RT- Brings hooks up
 
+LB- Leans the mechanism(that the hooks are attached to) forwards.
+
+RB- Leans the mechanism(that the hooks are attached to) backwards.
