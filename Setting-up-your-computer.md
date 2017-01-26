@@ -16,6 +16,12 @@ The most relevant sections (for us) include:
 
 Including all continuations (in grey), which are unlisted.
 
+# 3rd Party Libraries
+
+[CANTalon/Talon SRX](http://www.ctr-electronics.com/talon-srx.html) - CAN motor contoroler
+
+[GADGETEER PIGEON IMUP](http://www.ctr-electronics.com/sensors/gadgeteer-imu-module-pigeon.html) - containing a 3-axis magnetometer, accelerometer, and gyro. But we mostly use the gyro. The other parts help to keep the gyro in calibration.
+
 # FRC 2017 Update Suite
 
 See [WPIlibs guide](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599671-installing-the-frc-2017-update-suite-all-languages). You will have to make an NI (National Instruments) account to download the update suite and will need it when installing.
