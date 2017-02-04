@@ -18,7 +18,7 @@ Resources:
 
 [Codeacademy's Java Course](https://www.codecademy.com/learn/learn-java) - Teaches basic programming, including most/all of the main topics with an interactive editor and practice problems. Teaches at a quite basic level, and can be too hand-holding, so use with caution. Covers all main topics, but very basically.
 
-[Newcircle's Java Overview](https://newcircle.com/bookshelf/java_fundamentals_tutorial/data_types) 
+[Newcircle's Java Overview](https://newcircle.com/bookshelf/java_fundamentals_tutorial/index#overview_of_java) 
 
 # 2. Git + Github
 
