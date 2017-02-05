@@ -10,13 +10,17 @@ Old Projects on Github - Completed projects on github can be used as a reference
 
 # 1. Java/Programming Basics   
 
-Main topics: Data storage, functions, loops, conditionals, object-oriented programming. Make sure that you know how to make and edit programs in eclipse.
+Things to know: variables (doubles, ints, strings), arrays, using functions/methods, using objects (making them (constructors),  using object methods), loops (for, while, do-while), conditionals (if and switch statements), object-oriented programming (making your own classes, object methods, constructors, instance variables). Know how to make and edit programs in eclipse.
 
 Resources:
 
-[Sam's Teach Yourself Java in 24 Hours Book](https://progwolf.files.wordpress.com/2013/04/java-7-android-sams-teach-yourself-in-24-hours.pdf) - Quite comprehesive, but for robotics programming, really only through ch. 12 is needed. Feel free to skip around if you feel like you get it, the book often goes into more detail than needed. Includes practice exercises. Covers all main topics.
+[Sam's Teach Yourself Java in 24 Hours Book](https://progwolf.files.wordpress.com/2013/04/java-7-android-sams-teach-yourself-in-24-hours.pdf) - Quite comprehesive, but for robotics programming, really only through ch. 12 is needed. Feel free to skip around if you feel like you get it, the book often goes into more detail than needed. Includes practice exercises. 
 
-[Codeacademy's Java Course](https://www.codecademy.com/learn/learn-java) - Teaches basic programming, including most/all of the main topics with an interactive editor and practice problems. Teaches at a quite basic level, and can be too hand-holding, so use with caution. Covers all main topics, but very basically.
+[Official Java Tutorials (Learning the Java Language)](https://docs.oracle.com/javase/tutorial/java/index.html) - Official and comprehesive, but can be technical. May have more than you _need_ to know, but you can never know too much. Especially check out "Language Basics" and "Classes and Objects".
+
+[Codeacademy's Java Course](https://www.codecademy.com/learn/learn-java) - Teaches basic programming, including most/all of the main topics with an interactive editor and practice problems. Teaches at a quite basic level, and can be too hand-holding, so use with caution.
+
+
 
 [Newcircle's Java Overview](https://newcircle.com/bookshelf/java_fundamentals_tutorial/index#overview_of_java) 
 
