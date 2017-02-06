@@ -18,6 +18,8 @@ Including all continuations (in grey), which are unlisted.
 
 # 3rd Party Libraries
 
+All CTR Electronics library are included in the CTRE Toolkit found [here](http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources).
+
 [CANTalon/Talon SRX](http://www.ctr-electronics.com/talon-srx.html) - CAN motor contoroler
 
 [GADGETEER PIGEON IMUP](http://www.ctr-electronics.com/sensors/gadgeteer-imu-module-pigeon.html) - containing a 3-axis magnetometer, accelerometer, and gyro. But we mostly use the gyro. The other parts help to keep the gyro in calibration.
