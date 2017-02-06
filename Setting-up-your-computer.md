@@ -18,7 +18,7 @@ Including all continuations (in grey), which are unlisted.
 
 # 3rd Party Libraries
 
-All CTR Electronics library are included in the CTRE Toolkit found [here](http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources).
+All CTR Electronics libraries are included in the CTRE Toolkit found [here](http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources).
 
 [CANTalon/Talon SRX](http://www.ctr-electronics.com/talon-srx.html) - CAN motor contoroler
 
