@@ -1,6 +1,16 @@
 # 2017
 
-TBD
+MecanumDrive - Left stick y axis controls forwards/backwards movement, left stick x-axis controls rotation, right stick  x-axis controls strafing
+
+Start Button - Toggle manual shooting mode
+
+B Button - Toggle ball pickup/ball elevator
+
+X Button - Activate gear auto-placement
+
+Y Button - Toggle auto-aim, elevator, and shooting 
+
+Right Bumper - Toggle manual shooter/elevator
 
 # 2017 - Pre-Season / Prototype 
 
