@@ -26,7 +26,7 @@ All CTR Electronics libraries are included in the CTRE Toolkit found [here](http
 
 # FRC 2017 Update Suite
 
-See [WPIlibs guide](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599671-installing-the-frc-2017-update-suite-all-languages). You will have to make an NI (National Instruments) account to download the update suite and will need it when installing.
+See [WPIlibs guide](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599671-installing-the-frc-2017-update-suite-all-languages). You will have to make an NI (National Instruments) account to [download the update suite](http://www.ni.com/download/first-robotics-software-2015/5112/en/) and will need it during the installation.
 
 Serial Number: M82X13780
 
@@ -35,6 +35,8 @@ Tools can be found here:
 Imaging tool: C:\Program Files (x86)\National Instruments\LabVIEW 2016\project\roboRIO Tool
 
 Driver Station: C:\Program Files (x86)\FRC Driver Station
+
+RoboRIO interface(must use Internet Explorer): roboRIO-3242-FRC.local
 
 # Git + Github
 
