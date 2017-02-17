@@ -2,7 +2,7 @@
 
 MecanumDrive - Left stick y axis controls forwards/backwards movement, left stick x-axis controls rotation, right stick  x-axis controls strafing
 
-Start Button - Toggle manual shooting mode
+Start Button - Cancel all autoadjusts.
 
 B Button - Toggle ball pickup/ball elevator
 
