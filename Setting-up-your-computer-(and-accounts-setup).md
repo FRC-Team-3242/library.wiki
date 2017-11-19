@@ -38,7 +38,13 @@ Driver Station: C:\Program Files (x86)\FRC Driver Station
 
 RoboRIO interface(must use Internet Explorer): roboRIO-3242-FRC.local
 
-# Git + Github
+# Git + GitHub
 
 See this [guide](https://www.atlassian.com/git/tutorials/install-git/windows/). Don't mind the other sections or the optional step.
+
+You should also make a [GitHub](https://github.com) account. Once you have made you account, contact your team leader for an invite to the FRC-Team-3242 organization.
+
+# Trello
+
+Make a [Trello](trello.com) account. Once you have made an account, contact your team leader for an invite to the team.
 
